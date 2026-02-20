@@ -1,2 +1,3 @@
-# football-talent-discovery
-Exported from Caffeine project: Football Talent Discovery
+## Football Talent Discovery
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

@@ -1,0 +1,22 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining routes for Home, About, and Players Gallery pages with a shared layout including Navbar and Footer.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including fetching player counts, scout counts, newsletter subscribers, featured players, filtered players, and mutations for newsletter subscription and scout registration.",
+  "frontend/src/pages/Home.tsx": "Homepage component that composes all major sections including hero, statistics, featured players carousel, how it works, testimonials, and scout CTA.",
+  "frontend/src/pages/About.tsx": "About page displaying platform mission, vision, how it works explanation, and FAQ section with comprehensive information about OWOOLAB IWE BALL.",
+  "frontend/src/pages/PlayersGallery.tsx": "Players gallery page with filtering capabilities, displaying all registered players in a responsive grid with loading states and empty state handling.",
+  "frontend/src/components/layout/Navbar.tsx": "Responsive navigation bar with OWOOLAB IWE BALL branding, mobile hamburger menu, navigation links, and Internet Identity authentication integration.",
+  "frontend/src/components/layout/Footer.tsx": "Footer component with branding, quick links, social media icons, newsletter subscription form, and caffeine.ai attribution with UTM tracking.",
+  "frontend/src/components/home/HeroSection.tsx": "Hero section with stadium background, compelling headline about discovering football talent, and call-to-action buttons for exploring players and learning more.",
+  "frontend/src/components/home/StatisticsSection.tsx": "Statistics showcase displaying animated counters for total players, scouts, countries covered, and successful connections with icons and loading states.",
+  "frontend/src/components/home/FeaturedPlayersCarousel.tsx": "Auto-playing carousel showcasing top-rated featured players with profile photos, positions, ratings, and responsive navigation controls using useState for carousel API management.",
+  "frontend/src/components/home/HowItWorksSection.tsx": "Step-by-step visual guide explaining the platform workflow from player registration to scout connection with football-themed icons.",
+  "frontend/src/components/home/TestimonialsSection.tsx": "Testimonials section with success stories from scouts and players displayed in cards over a football pitch background.",
+  "frontend/src/components/home/ScoutCTASection.tsx": "Call-to-action section targeting scouts with benefits list and prominent sign-up button integrated with Internet Identity.",
+  "frontend/src/components/about/FAQSection.tsx": "Expandable accordion-style FAQ section with 8 frequently asked questions covering registration, privacy, platform features, and usage.",
+  "frontend/src/components/players/PlayerCard.tsx": "Reusable player card component displaying player photo, name, position badge, nationality, age, and rating with hover effects.",
+  "frontend/src/components/players/PlayerFilters.tsx": "Collapsible filter panel with controls for position, age range, nationality, and rating filters with apply and clear functionality.",
+  "frontend/src/components/ui/SkeletonCard.tsx": "Skeleton loading card component matching player card layout for use during data fetching states.",
+  "frontend/src/index.css": "Global styles with OKLCH color system defining football pitch green theme colors, custom scrollbar, touch-friendly tap targets, and utility classes.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended football-themed color palette (pitch-green, pitch-dark), custom fonts (Inter, Poppins), and design tokens.",
+  "frontend/src/components/common/SkeletonCard.tsx": "Skeleton loading card component matching player card layout for use during data fetching states across the application."
+}

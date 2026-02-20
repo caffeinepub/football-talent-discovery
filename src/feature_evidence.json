@@ -1,0 +1,238 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-add-owoolab-iwe-ball-branding-to-the-navigation-bar-and-footer-including-the-platform-name-and-tagline",
+      "featureTitle": "Add OWOOLAB IWE BALL branding to the navigation bar and footer, including the platform name and tagline",
+      "files": [
+        "frontend/src/components/layout/Footer.tsx",
+        "frontend/src/components/layout/Navbar.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-testimonials-section-on-the-homepage-featuring-success-stories-from-scouts-and-players-who-have-used-the-platform",
+      "featureTitle": "Create a testimonials section on the homepage featuring success stories from scouts and players who have used the platform",
+      "files": [
+        "frontend/src/components/home/TestimonialsSection.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-statistics-showcase-section-on-the-homepage-displaying-key-platform-metrics-such-as-total-players-registered-total-scouts-active-successful-connections-made-and-countries-covered",
+      "featureTitle": "Implement a statistics showcase section on the homepage displaying key platform metrics such as total players registered, total scouts active, successful connections made, and countries covered",
+      "files": [
+        "frontend/src/components/home/StatisticsSection.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-15"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-featured-players-carousel-on-the-homepage-showcasing-top-rated-or-recently-added-players-with-their-profile-photos-names-positions-and-key-stats",
+      "featureTitle": "Create a featured players carousel on the homepage showcasing top-rated or recently added players with their profile photos, names, positions, and key stats",
+      "files": [
+        "frontend/src/components/home/FeaturedPlayersCarousel.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-call-to-action-section-encouraging-scouts-to-join-the-platform-with-a-prominent-sign-up-button-and-benefits-list",
+      "featureTitle": "Add a call-to-action section encouraging scouts to join the platform with a prominent sign-up button and benefits list",
+      "files": [
+        "frontend/src/components/home/ScoutCTASection.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-players-gallery-page-displaying-all-registered-players-in-a-grid-layout-with-filtering-and-sorting-capabilities-by-position-age-nationality-and-rating",
+      "featureTitle": "Implement a players gallery page displaying all registered players in a grid layout with filtering and sorting capabilities by position, age, nationality, and rating",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/players/PlayerCard.tsx",
+        "frontend/src/components/players/PlayerFilters.tsx",
+        "frontend/src/pages/PlayersGallery.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-18"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-how-it-works-section-on-the-homepage-with-step-by-step-visual-guide-explaining-the-player-registration-profile-creation-scout-discovery-and-connection-process",
+      "featureTitle": "Add a how it works section on the homepage with step-by-step visual guide explaining the player registration, profile creation, scout discovery, and connection process",
+      "files": [
+        "frontend/src/components/home/HowItWorksSection.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-faq-section-on-the-about-page-addressing-common-questions-about-platform-usage-registration-privacy-and-talent-discovery-process",
+      "featureTitle": "Create a FAQ section on the About page addressing common questions about platform usage, registration, privacy, and talent discovery process",
+      "files": [
+        "frontend/src/components/about/FAQSection.tsx",
+        "frontend/src/pages/About.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-20"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-newsletter-subscription-form-in-the-footer-allowing-users-to-subscribe-with-their-email-to-receive-platform-updates-and-talent-discovery-insights",
+      "featureTitle": "Implement a newsletter subscription form in the footer allowing users to subscribe with their email to receive platform updates and talent discovery insights",
+      "files": [
+        "frontend/src/components/layout/Footer.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-21"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-social-media-integration-placeholders-in-the-footer-with-icons-for-facebook-twitter-instagram-and-linkedin-linking-to-owoolab-iwe-ball-social-profiles",
+      "featureTitle": "Add social media integration placeholders in the footer with icons for Facebook, Twitter, Instagram, and LinkedIn linking to OWOOLAB IWE BALL social profiles",
+      "files": [
+        "frontend/src/components/layout/Footer.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-22"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-loading-states-and-skeleton-screens-across-all-pages-to-improve-perceived-performance-during-data-fetching",
+      "featureTitle": "Implement loading states and skeleton screens across all pages to improve perceived performance during data fetching",
+      "files": [
+        "frontend/src/components/home/FeaturedPlayersCarousel.tsx",
+        "frontend/src/components/home/StatisticsSection.tsx",
+        "frontend/src/pages/PlayersGallery.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-23"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-ensure-full-mobile-responsiveness-across-all-pages-with-optimized-layouts-for-tablet-and-mobile-devices-including-touch-friendly-navigation-and-forms",
+      "featureTitle": "Ensure full mobile responsiveness across all pages with optimized layouts for tablet and mobile devices, including touch-friendly navigation and forms",
+      "files": [
+        "frontend/src/components/home/FeaturedPlayersCarousel.tsx",
+        "frontend/src/components/home/TestimonialsSection.tsx",
+        "frontend/src/components/layout/Footer.tsx",
+        "frontend/src/components/layout/Navbar.tsx",
+        "frontend/src/index.css",
+        "frontend/src/pages/PlayersGallery.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-24"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

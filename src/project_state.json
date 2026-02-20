@@ -1,0 +1,215 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Full professional website for football talent discovery apps",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- OWOOLAB IWE BALL logo with football and talent discovery theme, modern and professional design (owoolab-logo.dim_200x200.png)\n- Football player action shot for featured players section, diverse athlete in motion (featured-player-1.dim_300x300.png)\n- Scout analyzing player performance illustration for how it works section (scout-analysis-icon.dim_150x150.png)\n- Football pitch background pattern for testimonials section backdrop (testimonials-bg.dim_1200x400.png)\n- Success handshake icon for statistics section representing successful connections (handshake-icon.dim_100x100.png)\n- Globe with football icon for statistics section representing countries covered (globe-football-icon.dim_100x100.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-homepage-with-a-hero-section-showcasing-the-football-talent-discovery-platform-including-a-compelling-headline-subheadline-and-call-to-action-button",
+      "title": "Create a homepage with a hero section showcasing the football talent discovery platform, including a compelling headline, subheadline, and call-to-action button",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-player-profile-system-where-scouts-can-view-detailed-player-information-including-name-position-age-nationality-statistics-and-performance-metrics",
+      "title": "Implement a player profile system where scouts can view detailed player information including name, position, age, nationality, statistics, and performance metrics",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-scout-dashboard-where-scouts-can-search-and-filter-players-by-position-age-nationality-and-skill-level",
+      "title": "Create a scout dashboard where scouts can search and filter players by position, age, nationality, and skill level",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-user-authentication-system-allowing-scouts-and-players-to-register-and-log-in-using-internet-identity",
+      "title": "Implement user authentication system allowing scouts and players to register and log in using Internet Identity",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-player-registration-form-where-players-can-submit-their-profile-information-including-personal-details-position-statistics-and-video-highlights-url",
+      "title": "Create a player registration form where players can submit their profile information including personal details, position, statistics, and video highlights URL",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-features-section-on-the-homepage-highlighting-key-platform-capabilities-such-as-talent-search-performance-analytics-and-scouting-network",
+      "title": "Build a features section on the homepage highlighting key platform capabilities such as talent search, performance analytics, and scouting network",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-page-explaining-the-platform-s-mission-vision-and-how-the-talent-discovery-system-works",
+      "title": "Create an about page explaining the platform's mission, vision, and how the talent discovery system works",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-contact-form-allowing-users-to-send-inquiries-with-name-email-subject-and-message-fields",
+      "title": "Implement a contact form allowing users to send inquiries with name, email, subject, and message fields",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-responsive-navigation-bar-with-links-to-home-players-scouts-about-and-contact-pages",
+      "title": "Create a responsive navigation bar with links to Home, Players, Scouts, About, and Contact pages",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-footer-section-with-platform-information-quick-links-and-social-media-placeholders",
+      "title": "Implement a footer section with platform information, quick links, and social media placeholders",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-and-implement-a-professional-modern-visual-theme-with-a-cohesive-color-scheme-that-evokes-energy-athleticism-and-professionalism-suitable-for-a-sports-talent-platform-using-vibrant-greens-and-whites-inspired-by-football-pitch-aesthetics-with-clean-typography-and-dynamic-layouts",
+      "title": "Design and implement a professional, modern visual theme with a cohesive color scheme that evokes energy, athleticism, and professionalism suitable for a sports talent platform, using vibrant greens and whites inspired by football pitch aesthetics, with clean typography and dynamic layouts",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-generated-hero-background-image-and-football-related-visual-assets-as-static-assets-in-frontend-public-assets-generated",
+      "title": "Render generated hero background image and football-related visual assets as static assets in frontend/public/assets/generated",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-owoolab-iwe-ball-branding-to-the-navigation-bar-and-footer-including-the-platform-name-and-tagline",
+      "title": "Add OWOOLAB IWE BALL branding to the navigation bar and footer, including the platform name and tagline",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-testimonials-section-on-the-homepage-featuring-success-stories-from-scouts-and-players-who-have-used-the-platform",
+      "title": "Create a testimonials section on the homepage featuring success stories from scouts and players who have used the platform",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-statistics-showcase-section-on-the-homepage-displaying-key-platform-metrics-such-as-total-players-registered-total-scouts-active-successful-connections-made-and-countries-covered",
+      "title": "Implement a statistics showcase section on the homepage displaying key platform metrics such as total players registered, total scouts active, successful connections made, and countries covered",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-featured-players-carousel-on-the-homepage-showcasing-top-rated-or-recently-added-players-with-their-profile-photos-names-positions-and-key-stats",
+      "title": "Create a featured players carousel on the homepage showcasing top-rated or recently added players with their profile photos, names, positions, and key stats",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-call-to-action-section-encouraging-scouts-to-join-the-platform-with-a-prominent-sign-up-button-and-benefits-list",
+      "title": "Add a call-to-action section encouraging scouts to join the platform with a prominent sign-up button and benefits list",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-players-gallery-page-displaying-all-registered-players-in-a-grid-layout-with-filtering-and-sorting-capabilities-by-position-age-nationality-and-rating",
+      "title": "Implement a players gallery page displaying all registered players in a grid layout with filtering and sorting capabilities by position, age, nationality, and rating",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-how-it-works-section-on-the-homepage-with-step-by-step-visual-guide-explaining-the-player-registration-profile-creation-scout-discovery-and-connection-process",
+      "title": "Add a how it works section on the homepage with step-by-step visual guide explaining the player registration, profile creation, scout discovery, and connection process",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-faq-section-on-the-about-page-addressing-common-questions-about-platform-usage-registration-privacy-and-talent-discovery-process",
+      "title": "Create a FAQ section on the About page addressing common questions about platform usage, registration, privacy, and talent discovery process",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-newsletter-subscription-form-in-the-footer-allowing-users-to-subscribe-with-their-email-to-receive-platform-updates-and-talent-discovery-insights",
+      "title": "Implement a newsletter subscription form in the footer allowing users to subscribe with their email to receive platform updates and talent discovery insights",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-social-media-integration-placeholders-in-the-footer-with-icons-for-facebook-twitter-instagram-and-linkedin-linking-to-owoolab-iwe-ball-social-profiles",
+      "title": "Add social media integration placeholders in the footer with icons for Facebook, Twitter, Instagram, and LinkedIn linking to OWOOLAB IWE BALL social profiles",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-loading-states-and-skeleton-screens-across-all-pages-to-improve-perceived-performance-during-data-fetching",
+      "title": "Implement loading states and skeleton screens across all pages to improve perceived performance during data fetching",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-full-mobile-responsiveness-across-all-pages-with-optimized-layouts-for-tablet-and-mobile-devices-including-touch-friendly-navigation-and-forms",
+      "title": "Ensure full mobile responsiveness across all pages with optimized layouts for tablet and mobile devices, including touch-friendly navigation and forms",
+      "reqIds": [
+        "REQ-24"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create full professional website for football talent discovery apps",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Football Talent Discovery",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

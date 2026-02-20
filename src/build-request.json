@@ -1,0 +1,266 @@
+{
+  "kind": "build_request",
+  "title": "Complete professional football talent discovery platform for OWOOLAB IWE BALL",
+  "projectName": "OWOOLAB IWE BALL",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-13",
+      "text": "Add OWOOLAB IWE BALL branding to the navigation bar and footer, including the platform name and tagline",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "OWOOLAB IWE BALL"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Platform name 'OWOOLAB IWE BALL' is displayed prominently in the navigation bar",
+        "Footer includes OWOOLAB IWE BALL branding and description",
+        "Branding is consistent across all pages"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Create a testimonials section on the homepage featuring success stories from scouts and players who have used the platform",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "FULL PROFESSIONAL WEBSITE"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Testimonials section displays at least 3 testimonial cards",
+        "Each testimonial includes name, role (scout/player), photo placeholder, and quote",
+        "Section is visually aligned with the football pitch aesthetic theme"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Implement a statistics showcase section on the homepage displaying key platform metrics such as total players registered, total scouts active, successful connections made, and countries covered",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "FULL PROFESSIONAL WEBSITE"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend provides endpoints to retrieve platform statistics",
+        "Frontend displays statistics in an animated counter format",
+        "Statistics are prominently displayed with icons and labels",
+        "Data updates dynamically from the backend"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "text": "Create a featured players carousel on the homepage showcasing top-rated or recently added players with their profile photos, names, positions, and key stats",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "FULL PROFESSIONAL WEBSITE",
+          "FOOTBALL TALENT DISCOVERY"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend provides an endpoint to fetch featured players",
+        "Carousel displays player cards with profile photo, name, position, age, and nationality",
+        "Carousel supports navigation with previous/next buttons and auto-advance",
+        "Clicking a player card navigates to their full profile page"
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "Add a call-to-action section encouraging scouts to join the platform with a prominent sign-up button and benefits list",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "FULL PROFESSIONAL WEBSITE"
+        ]
+      },
+      "acceptanceCriteria": [
+        "CTA section is positioned strategically on the homepage",
+        "Section includes compelling headline and subheadline targeting scouts",
+        "Benefits list highlights platform advantages for scouts",
+        "Sign-up button links to authentication flow"
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "text": "Implement a players gallery page displaying all registered players in a grid layout with filtering and sorting capabilities by position, age, nationality, and rating",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "FULL PROFESSIONAL WEBSITE",
+          "FOOTBALL TALENT DISCOVERY"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend provides paginated endpoint for player listings with filter and sort parameters",
+        "Gallery displays player cards in a responsive grid",
+        "Filter controls allow selection by position, age range, nationality, and rating",
+        "Sort options include alphabetical, age, and rating",
+        "Pagination controls are present for large datasets"
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "text": "Add a how it works section on the homepage with step-by-step visual guide explaining the player registration, profile creation, scout discovery, and connection process",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "FULL PROFESSIONAL WEBSITE"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section displays 3-4 steps with icons, titles, and descriptions",
+        "Steps flow logically from player registration to scout connection",
+        "Visual design uses football-themed icons and the platform color scheme",
+        "Section is responsive and readable on all devices"
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Create a FAQ section on the About page addressing common questions about platform usage, registration, privacy, and talent discovery process",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "FULL PROFESSIONAL WEBSITE"
+        ]
+      },
+      "acceptanceCriteria": [
+        "FAQ section includes at least 6-8 frequently asked questions",
+        "Each question is expandable/collapsible accordion style",
+        "Questions cover player registration, scout features, privacy, and platform benefits",
+        "Answers are clear, concise, and professional"
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "text": "Implement a newsletter subscription form in the footer allowing users to subscribe with their email to receive platform updates and talent discovery insights",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "FULL PROFESSIONAL WEBSITE"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend stores newsletter subscriber emails with subscription date",
+        "Footer contains email input field and subscribe button",
+        "Form validates email format before submission",
+        "Success message displays after successful subscription",
+        "Duplicate subscriptions are prevented"
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "text": "Add social media integration placeholders in the footer with icons for Facebook, Twitter, Instagram, and LinkedIn linking to OWOOLAB IWE BALL social profiles",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "FULL PROFESSIONAL WEBSITE",
+          "OWOOLAB IWE BALL"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer displays social media icons for major platforms",
+        "Icons use consistent styling matching the platform theme",
+        "Links are configured as placeholders (#) or actual social URLs if provided",
+        "Icons have hover effects for better interactivity"
+      ]
+    },
+    {
+      "id": "REQ-23",
+      "text": "Implement loading states and skeleton screens across all pages to improve perceived performance during data fetching",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "FULL PROFESSIONAL WEBSITE"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All data-dependent components show skeleton loaders during fetch",
+        "Loading states match the layout of actual content",
+        "Smooth transitions from loading to loaded states",
+        "Loading indicators are consistent with the platform theme"
+      ]
+    },
+    {
+      "id": "REQ-24",
+      "text": "Ensure full mobile responsiveness across all pages with optimized layouts for tablet and mobile devices, including touch-friendly navigation and forms",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "FULL PROFESSIONAL WEBSITE"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All pages render correctly on mobile (320px+), tablet (768px+), and desktop (1024px+)",
+        "Navigation collapses to hamburger menu on mobile",
+        "Forms and buttons are touch-friendly with adequate spacing",
+        "Images and content scale appropriately without horizontal scroll",
+        "Text remains readable at all viewport sizes"
+      ]
+    }
+  ],
+  "constraints": [
+    "Must use Internet Identity for authentication only",
+    "Backend must be single-actor architecture in Motoko",
+    "Frontend must use React, TypeScript, Tailwind CSS, and React Query",
+    "All image assets must be served from frontend/public/assets/generated",
+    "Do not modify immutable frontend paths including hooks and UI components"
+  ],
+  "nonGoals": [
+    "Third-party authentication providers beyond Internet Identity",
+    "Real-time chat or messaging features",
+    "Payment processing or subscription management",
+    "Mobile app development",
+    "Video streaming infrastructure",
+    "Integration with external social media APIs"
+  ],
+  "imageRequirements": {
+    "required": [
+      "OWOOLAB IWE BALL logo with football and talent discovery theme, modern and professional design (owoolab-logo.dim_200x200.png)",
+      "Football player action shot for featured players section, diverse athlete in motion (featured-player-1.dim_300x300.png)",
+      "Scout analyzing player performance illustration for how it works section (scout-analysis-icon.dim_150x150.png)",
+      "Football pitch background pattern for testimonials section backdrop (testimonials-bg.dim_1200x400.png)",
+      "Success handshake icon for statistics section representing successful connections (handshake-icon.dim_100x100.png)",
+      "Globe with football icon for statistics section representing countries covered (globe-football-icon.dim_100x100.png)"
+    ],
+    "edits": []
+  }
+}

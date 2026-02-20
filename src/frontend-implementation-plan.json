@@ -1,0 +1,298 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Complete professional football talent discovery platform for OWOOLAB IWE BALL",
+  "requirements": [
+    {
+      "id": "REQ-13",
+      "summary": "Add OWOOLAB IWE BALL branding to navigation bar and footer with platform name and tagline",
+      "acceptanceCriteria": [
+        "Platform name 'OWOOLAB IWE BALL' is displayed prominently in the navigation bar",
+        "Footer includes OWOOLAB IWE BALL branding and description",
+        "Branding is consistent across all pages"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/layout/Navbar.tsx",
+          "operation": "modify",
+          "description": "Update navigation bar to include OWOOLAB IWE BALL logo using the generated logo asset at frontend/public/assets/generated/owoolab-logo.dim_200x200.png, platform name, and tagline. Ensure branding is responsive and prominently displayed."
+        },
+        {
+          "path": "frontend/src/components/layout/Footer.tsx",
+          "operation": "modify",
+          "description": "Add OWOOLAB IWE BALL branding section in the footer including the logo from frontend/public/assets/generated/owoolab-logo.dim_200x200.png, platform name, and description/tagline explaining the talent discovery mission."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Create testimonials section on homepage with success stories from scouts and players",
+      "acceptanceCriteria": [
+        "Testimonials section displays at least 3 testimonial cards",
+        "Each testimonial includes name, role (scout/player), photo placeholder, and quote",
+        "Section is visually aligned with the football pitch aesthetic theme"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/home/TestimonialsSection.tsx",
+          "operation": "create",
+          "description": "Create testimonials section component displaying 3+ testimonial cards with name, role, photo placeholder, and quotes. Use the football pitch background pattern from frontend/public/assets/generated/testimonials-bg.dim_1200x400.png as the section backdrop. Style with Tailwind CSS to align with the football aesthetic theme."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Import and integrate TestimonialsSection component into the homepage layout, positioning it after the featured players section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "summary": "Implement statistics showcase section on homepage displaying platform metrics with animated counters",
+      "acceptanceCriteria": [
+        "Frontend displays statistics in an animated counter format",
+        "Statistics are prominently displayed with icons and labels",
+        "Data updates dynamically from the backend"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/home/StatisticsSection.tsx",
+          "operation": "create",
+          "description": "Create statistics showcase component that fetches platform metrics from backend methods (getTotalPlayerCount, getTotalScoutCount, getTotalNewsletterSubscribers). Display animated counters for total players registered, total scouts active, successful connections (use frontend/public/assets/generated/handshake-icon.dim_100x100.png), and countries covered (use frontend/public/assets/generated/globe-football-icon.dim_100x100.png). Use React Query for data fetching and implement counter animation using CSS or JS animation."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Import and integrate StatisticsSection component into the homepage layout, positioning it prominently in the upper section of the page."
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Create featured players carousel on homepage showcasing top-rated or recently added players",
+      "acceptanceCriteria": [
+        "Carousel displays player cards with profile photo, name, position, age, and nationality",
+        "Carousel supports navigation with previous/next buttons and auto-advance",
+        "Clicking a player card navigates to their full profile page"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/home/FeaturedPlayersCarousel.tsx",
+          "operation": "create",
+          "description": "Create featured players carousel component that fetches featured players using the getFeaturedPlayers backend method. Display player cards with profile photo (use frontend/public/assets/generated/featured-player-1.dim_300x300.png as fallback), name, position, age, and nationality. Implement carousel navigation with previous/next buttons and auto-advance functionality. Enable click navigation to individual player profile pages using player ID."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Import and integrate FeaturedPlayersCarousel component into the homepage layout, positioning it as a prominent section after the hero area."
+        }
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "summary": "Add call-to-action section encouraging scouts to join the platform",
+      "acceptanceCriteria": [
+        "CTA section is positioned strategically on the homepage",
+        "Section includes compelling headline and subheadline targeting scouts",
+        "Benefits list highlights platform advantages for scouts",
+        "Sign-up button links to authentication flow"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/home/ScoutCTASection.tsx",
+          "operation": "create",
+          "description": "Create call-to-action section component targeting scouts with compelling headline, subheadline, benefits list highlighting platform advantages, and prominent sign-up button that triggers authentication flow. Style with Tailwind CSS using football-themed colors."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Import and integrate ScoutCTASection component into the homepage layout, positioning it strategically near the bottom of the page before the footer."
+        }
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "summary": "Implement players gallery page with grid layout, filtering by position, age, nationality, rating, and sorting capabilities",
+      "acceptanceCriteria": [
+        "Gallery displays player cards in a responsive grid",
+        "Filter controls allow selection by position, age range, nationality, and rating",
+        "Sort options include alphabetical, age, and rating",
+        "Pagination controls are present for large datasets"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/PlayersGallery.tsx",
+          "operation": "create",
+          "description": "Create players gallery page displaying all registered players in a responsive grid layout. Implement filter controls for position (using Position enum), age range, nationality, and rating using the getFilteredPlayers backend method with PlayerFilters. Add sort functionality using getPlayersSortedByAge and getPlayersSortedByNationality methods. Include pagination controls for large datasets. Each player card should display photo, name, position, age, nationality, and rating with click navigation to profile."
+        },
+        {
+          "path": "frontend/src/components/players/PlayerFilters.tsx",
+          "operation": "create",
+          "description": "Create player filters component with dropdown/select controls for position, age range slider, nationality dropdown, and rating range. Emit filter changes to parent component for query updates."
+        },
+        {
+          "path": "frontend/src/components/players/PlayerCard.tsx",
+          "operation": "create",
+          "description": "Create reusable player card component displaying player photo, name, position, age, nationality, and rating. Make card clickable to navigate to player profile page. Style with Tailwind CSS and football theme."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for PlayersGallery page at /players path and ensure navigation links in Navbar include a link to the players gallery."
+        }
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "summary": "Add how it works section on homepage with step-by-step visual guide",
+      "acceptanceCriteria": [
+        "Section displays 3-4 steps with icons, titles, and descriptions",
+        "Steps flow logically from player registration to scout connection",
+        "Visual design uses football-themed icons and the platform color scheme",
+        "Section is responsive and readable on all devices"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/home/HowItWorksSection.tsx",
+          "operation": "create",
+          "description": "Create how it works section component displaying 3-4 steps with football-themed icons (use generated icons from frontend/public/assets/generated/icon-search.dim_128x128.png, frontend/public/assets/generated/icon-analytics.dim_128x128.png, frontend/public/assets/generated/icon-network.dim_128x128.png), titles, and descriptions. Steps should flow from player registration, profile creation, scout discovery, to connection process. Style with Tailwind CSS ensuring responsive layout."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Import and integrate HowItWorksSection component into the homepage layout, positioning it in the middle section after the featured players carousel."
+        }
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "summary": "Create FAQ section on About page with common questions about platform usage",
+      "acceptanceCriteria": [
+        "FAQ section includes at least 6-8 frequently asked questions",
+        "Each question is expandable/collapsible accordion style",
+        "Questions cover player registration, scout features, privacy, and platform benefits",
+        "Answers are clear, concise, and professional"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/about/FAQSection.tsx",
+          "operation": "create",
+          "description": "Create FAQ section component with 6-8 frequently asked questions in expandable/collapsible accordion format. Questions should cover player registration, scout features, privacy, and platform benefits. Use shadcn/ui Accordion component for interaction. Style with Tailwind CSS."
+        },
+        {
+          "path": "frontend/src/pages/About.tsx",
+          "operation": "modify",
+          "description": "Import and integrate FAQSection component into the About page layout, positioning it as a major section of the page."
+        }
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "summary": "Implement newsletter subscription form in footer with email validation",
+      "acceptanceCriteria": [
+        "Footer contains email input field and subscribe button",
+        "Form validates email format before submission",
+        "Success message displays after successful subscription",
+        "Duplicate subscriptions are prevented"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/layout/Footer.tsx",
+          "operation": "modify",
+          "description": "Add newsletter subscription form to the footer with email input field and subscribe button. Implement email format validation before submission. Call subscribeNewsletter backend method on form submit. Display success message after successful subscription and handle errors including duplicate subscriptions. Use React Query for mutation handling."
+        }
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "summary": "Add social media integration placeholders in footer with icons for major platforms",
+      "acceptanceCriteria": [
+        "Footer displays social media icons for major platforms",
+        "Icons use consistent styling matching the platform theme",
+        "Links are configured as placeholders (#) or actual social URLs if provided",
+        "Icons have hover effects for better interactivity"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/layout/Footer.tsx",
+          "operation": "modify",
+          "description": "Add social media icons section in the footer for Facebook, Twitter, Instagram, and LinkedIn. Use consistent styling with the platform theme, implement hover effects, and configure links as placeholders (#). Use Lucide React icons or similar icon library."
+        }
+      ]
+    },
+    {
+      "id": "REQ-23",
+      "summary": "Implement loading states and skeleton screens across all pages",
+      "acceptanceCriteria": [
+        "All data-dependent components show skeleton loaders during fetch",
+        "Loading states match the layout of actual content",
+        "Smooth transitions from loading to loaded states",
+        "Loading indicators are consistent with the platform theme"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ui/SkeletonCard.tsx",
+          "operation": "create",
+          "description": "Create reusable skeleton card component matching player card layout for use across the application. Use shadcn/ui Skeleton component as base and style with Tailwind CSS."
+        },
+        {
+          "path": "frontend/src/components/home/FeaturedPlayersCarousel.tsx",
+          "operation": "modify",
+          "description": "Add skeleton loading state using SkeletonCard component while featured players data is being fetched. Ensure smooth transition from loading to loaded state."
+        },
+        {
+          "path": "frontend/src/pages/PlayersGallery.tsx",
+          "operation": "modify",
+          "description": "Add skeleton loading state using SkeletonCard component in grid layout while player data is being fetched. Ensure smooth transition from loading to loaded state."
+        },
+        {
+          "path": "frontend/src/components/home/StatisticsSection.tsx",
+          "operation": "modify",
+          "description": "Add skeleton loading state for statistics while data is being fetched from backend. Use shadcn/ui Skeleton component."
+        }
+      ]
+    },
+    {
+      "id": "REQ-24",
+      "summary": "Ensure full mobile responsiveness across all pages with touch-friendly navigation",
+      "acceptanceCriteria": [
+        "All pages render correctly on mobile (320px+), tablet (768px+), and desktop (1024px+)",
+        "Navigation collapses to hamburger menu on mobile",
+        "Forms and buttons are touch-friendly with adequate spacing",
+        "Images and content scale appropriately without horizontal scroll",
+        "Text remains readable at all viewport sizes"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/layout/Navbar.tsx",
+          "operation": "modify",
+          "description": "Implement responsive navigation with hamburger menu for mobile devices (below 768px). Use Tailwind CSS responsive utilities and ensure touch-friendly tap targets. Add mobile menu component with smooth transitions."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add global responsive styles ensuring all text remains readable at all viewport sizes, images scale appropriately, and no horizontal scroll occurs. Define touch-friendly minimum tap target sizes (44px) for interactive elements."
+        },
+        {
+          "path": "frontend/src/components/home/TestimonialsSection.tsx",
+          "operation": "modify",
+          "description": "Ensure testimonials section is fully responsive with grid layout adjusting from single column on mobile to multiple columns on tablet and desktop. Test on 320px, 768px, and 1024px+ viewports."
+        },
+        {
+          "path": "frontend/src/components/home/FeaturedPlayersCarousel.tsx",
+          "operation": "modify",
+          "description": "Ensure carousel is responsive with appropriate card sizing and navigation controls on all devices. Make touch-friendly with swipe gestures on mobile."
+        },
+        {
+          "path": "frontend/src/pages/PlayersGallery.tsx",
+          "operation": "modify",
+          "description": "Ensure players gallery grid is fully responsive adjusting from 1 column on mobile to 2-3 columns on tablet to 4+ columns on desktop. Ensure filters adapt to mobile layout with collapsible filter panel."
+        },
+        {
+          "path": "frontend/src/components/layout/Footer.tsx",
+          "operation": "modify",
+          "description": "Ensure footer layout is responsive with sections stacking vertically on mobile and displaying in columns on tablet/desktop. Ensure newsletter form and social icons are touch-friendly."
+        }
+      ]
+    }
+  ]
+}
